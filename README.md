@@ -1,3 +1,5 @@
+# SOC L2 Incident Investigation & Response Projects
+
 A collection of practical cybersecurity projects focused on Security Operations Center (SOC) Level 2 incident investigation, security monitoring, digital forensics, and incident response across enterprise environments.
 
 This repository covers a range of security incidents and attack scenarios, including phishing-based malware infections, Microsoft Entra ID and Microsoft 365 account compromises, AWS IAM security incidents, and Active Directory initial access attacks.
