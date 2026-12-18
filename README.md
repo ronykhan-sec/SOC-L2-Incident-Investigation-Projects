@@ -20,7 +20,7 @@ The primary focus is on developing hands-on SOC L2 skills through practical inve
 
 📁 Projects
 
-Project 1: Phishing Attack Investigation & Incident Response
+# Project 1: Phishing Attack Investigation & Incident Response
 
 Investigate a phishing-based malware incident, from the initial email delivery to endpoint compromise and incident recovery.
 
@@ -34,9 +34,9 @@ Topics Covered:
 - Process and Network Activity Analysis
 - Scope and Impact Assessment
 - Containment, Eradication, and Recovery
-- 
 
-Project 2: Microsoft Cloud Account Compromise Investigation
+
+# Project 2: Microsoft Cloud Account Compromise Investigation
 
 Investigate suspicious identity and account activities across Microsoft Entra ID and Microsoft 365.
 
@@ -52,7 +52,7 @@ Topics Covered:
 - Account Compromise Investigation
 
 
-Project 3: AWS IAM Security Investigation
+# Project 3: AWS IAM Security Investigation
 
 Investigate suspicious authentication and identity-related activities within AWS environments.
 
@@ -67,7 +67,7 @@ Topics Covered:
 - CloudTrail Log Investigation
 
 
-Project 4: Active Directory Initial Access Investigation
+# Project 4: Active Directory Initial Access Investigation
 
 Investigate suspicious activities involving common enterprise initial access points.
 
