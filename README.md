@@ -1,10 +1,10 @@
-# ronykhan-sec-SOC-L2-Incident-Investigation-Projects
-A practical SOC L2 incident response project focused on investigating phishing-based malware attacks, analyzing email and endpoint evidence, identifying compromised devices, assessing incident impact, and performing containment, eradication, and recovery.
-SOC L2 Incident Investigation & Response Projects
+A collection of practical cybersecurity projects focused on Security Operations Center (SOC) Level 2 incident investigation, security monitoring, digital forensics, and incident response across enterprise environments.
 
-A collection of practical cybersecurity projects focused on Security Operations Center (SOC) Level 2 investigations, incident handling, and response procedures.
+This repository covers a range of security incidents and attack scenarios, including phishing-based malware infections, Microsoft Entra ID and Microsoft 365 account compromises, AWS IAM security incidents, and Active Directory initial access attacks.
 
-These projects demonstrate how security analysts investigate security incidents, analyze digital evidence, assess the scope and impact of attacks, and perform appropriate incident response actions.
+The projects demonstrate practical investigation techniques using security logs, endpoint telemetry, identity records, cloud audit trails, and network evidence to identify suspicious activities, determine the scope and impact of incidents, investigate root causes, and carry out appropriate response procedures.
+
+The primary focus is on developing hands-on SOC L2 skills through practical investigations, evidence analysis, incident handling, containment, eradication, and recovery.
 
 🎯 Project Objectives
 
