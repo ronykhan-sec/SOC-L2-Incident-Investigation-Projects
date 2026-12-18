@@ -32,8 +32,7 @@ Topics Covered:
 - Process and Network Activity Analysis
 - Scope and Impact Assessment
 - Containment, Eradication, and Recovery
-
-Status: In Progress
+- 
 
 Project 2: Microsoft Cloud Account Compromise Investigation
 
@@ -50,7 +49,6 @@ Topics Covered:
 - SharePoint and OneDrive File Activities
 - Account Compromise Investigation
 
-Status: Planned
 
 Project 3: AWS IAM Security Investigation
 
@@ -66,7 +64,6 @@ Topics Covered:
 - IAM User, Role, and Policy Changes
 - CloudTrail Log Investigation
 
-Status: Planned
 
 Project 4: Active Directory Initial Access Investigation
 
@@ -82,21 +79,20 @@ Topics Covered:
 - VPN and NPS Authentication Investigation
 - Post-Authentication Activity
 
-Status: Planned
 
 🛠️ Tools & Technologies
 
 Tools may vary depending on the investigation scenario and available lab environment.
 
-Category| Tools
-SIEM| Splunk, Wazuh, Microsoft Sentinel
-Endpoint Monitoring| Sysmon, Microsoft Defender for Endpoint
-Email Analysis| Thunderbird, PhishTool
+# Category| Tools
+SIEM | Splunk, Wazuh, Microsoft Sentinel
+Endpoint Monitoring | Sysmon, Microsoft Defender for Endpoint
+Email Analysis | Thunderbird, PhishTool
 Threat Intelligence| VirusTotal
-Cloud Investigation| Microsoft Entra ID, Microsoft 365, AWS CloudTrail
-Network Analysis| Wireshark, Zeek
-Operating Systems| Windows, Linux
-Lab Platforms| TryHackMe, Virtual Machines
+Cloud Investigation | Microsoft Entra ID, Microsoft 365, AWS CloudTrail
+Network Analysis | Wireshark, Zeek
+Operating Systems | Windows, Linux
+Lab Platforms | TryHackMe
 
 🔄 Incident Response Lifecycle
 
@@ -134,23 +130,10 @@ Where necessary, additional hands-on exercises may be performed using self-hoste
 
 All investigations are conducted for educational purposes in authorized environments.
 
-⚠️ Disclaimer
-
-This repository is intended for educational and defensive cybersecurity purposes only.
-
-All tools, techniques, and procedures are used for authorized security investigation, incident response, and learning activities.
-
-Sensitive information, credentials, and private organizational data will not be published.
-
 📚 Learning Resources
 
 - "TryHackMe" (https://tryhackme.com/)
-- "MITRE ATT&CK" (https://attack.mitre.org/)
-- "NIST Computer Security Incident Handling Guide" (https://csrc.nist.gov/pubs/sp/800/61/r2/final)
-- "Microsoft Learn - Microsoft Entra ID" (https://learn.microsoft.com/en-us/entra/)
-- "AWS CloudTrail Documentation" (https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-- "Wazuh Documentation" (https://documentation.wazuh.com/)
-
+- "MITRE ATT&CK" (https://attack.mitre.org
 ---
 
-Focus: SOC Level 2 | Incident Investigation | Digital Forensics | Incident Response
+Focus: SOC Level 2 | Incident Investigation | Incident Response
