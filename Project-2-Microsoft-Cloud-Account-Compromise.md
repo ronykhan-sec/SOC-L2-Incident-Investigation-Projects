@@ -80,13 +80,8 @@ activity from suspicious activity that still needs validation.
   Email subject mentioned             Urgent approval for new internal
                                       VPN access
 
-  Reply timestamp mentioned           2026-02-11 18:20:09
+   timestamp                          2026-02-11 18:20:09
 
-  Reply folder                        Deleted Items
-  -----------------------------------------------------------------------
-
-The exact source IP, first successful sign-in time, and other event
-details should be added from the lab logs. Do not infer missing values.
 
 ## 6. Conclusion
 
