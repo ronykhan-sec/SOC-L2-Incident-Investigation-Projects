@@ -70,7 +70,7 @@ suspicious endpoint activity.
 
 *Note: The lab demonstrated file quarantine and host isolation.
 Eradication and recovery above are recommended response steps, not
-actions confirmed as completed in the transcript.*
+actions confirmed as completed in the lab.*
 
 ## 6. Findings
 
