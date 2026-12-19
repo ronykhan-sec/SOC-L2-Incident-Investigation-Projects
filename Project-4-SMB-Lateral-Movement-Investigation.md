@@ -1,4 +1,4 @@
-# SMB Lateral Movement Investigation
+# Active Directory SMB Lateral Movement Investigation
 
 ## Introduction
 
@@ -107,8 +107,6 @@ The practical challenge indicates SMB-related share access associated with `ryan
 - **Source host:** `THM-HR-WS`
 - **Destination host:** `THM-SHR-SRV`
 - **Suspicious service:** `svc update`
-
-The transcript also mentions `whoami` and `ipconfig` as initial commands.
 
 ### Evidence-based assessment
 
