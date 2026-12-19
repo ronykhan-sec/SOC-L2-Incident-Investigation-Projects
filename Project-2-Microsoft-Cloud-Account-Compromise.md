@@ -61,23 +61,7 @@ Correlate sign-in, audit, and Microsoft 365 events using the user, time,
 IP address, application, and affected resource. Distinguish confirmed
 activity from suspicious activity that still needs validation.
 
-## 5. Incident Response
-
--   **Containment:** Block or disable the compromised account as
-    appropriate, revoke active sessions and refresh tokens, and review
-    sign-in restrictions.
--   **Eradication:** Remove unauthorized MFA methods, malicious inbox
-    rules, suspicious application permissions, and other persistence
-    mechanisms. Reset credentials.
--   **Recovery:** Restore access only after validating the account,
-    re-register trusted MFA methods, and monitor for further suspicious
-    activity.
-
-*These are recommended response actions. Record which actions were
-actually performed in the lab separately from actions proposed by the
-analyst.*
-
-## 6. Key Findings from the Walkthrough
+## 5. Key Findings from the Walkthrough
 
   -----------------------------------------------------------------------
   Finding                             Observed value
@@ -104,7 +88,7 @@ analyst.*
 The exact source IP, first successful sign-in time, and other event
 details should be added from the lab logs. Do not infer missing values.
 
-## 7. Conclusion
+## 6. Conclusion
 
 The investigation demonstrates how a cloud account compromise can be
 reconstructed by correlating Entra ID Sign-in Logs, Entra ID Audit Logs,
