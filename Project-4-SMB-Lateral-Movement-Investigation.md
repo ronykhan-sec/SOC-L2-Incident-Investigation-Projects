@@ -124,12 +124,3 @@ SMB share access and service installation are separate observations. Correlate t
 This investigation demonstrates how a SOC analyst can use Windows SMB share-access telemetry and service-installation events to investigate possible lateral movement in an Active Directory environment.
 
 The key evidence to correlate is the account, source host, destination host, share name, timestamp, and service details. Conclusions should remain limited to what the practical logs support.
-
-## Key Takeaways
-
-- Event ID 5140 helps identify network share access.
-- Event ID 5145 provides detailed share-access information.
-- Administrative-share access can be relevant to lateral movement investigations.
-- Event ID 7045 can reveal a service installation.
-- Share access does not, by itself, prove successful remote execution.
-- Correlate multiple events before drawing a conclusion.
