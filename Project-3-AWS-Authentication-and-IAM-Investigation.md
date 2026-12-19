@@ -30,7 +30,7 @@ index=AWS eventName="ConsoleLogin"
     responseElements.ConsoleLogin
 ```
 
-The walkthrough investigated Thomas's authentication activity and identified 10 failed authentication attempts plus one `Too many failed authentication attempts` event. No successful login by Thomas was confirmed in the transcript.
+The walkthrough investigated Thomas's authentication activity and identified 10 failed authentication attempts plus one `Too many failed authentication attempts` event.
 
 ### 2. Access Key Activity
 Reviewed CloudTrail API events to understand programmatic access and identify actions associated with an IAM identity or access key.
@@ -69,8 +69,6 @@ index=AWS eventName="AssumeRole"
     sourceIPAddress userAgent
 ```
 
-The investigation focused on tracing the identity that assumed a role and understanding how temporary STS credentials could be used for subsequent AWS API actions. Role session names were treated as investigation clues, not definitive proof of the actor's identity.
-
 ### 5. IAM Changes
 Reviewed IAM-related CloudTrail events to identify potentially risky identity and permission changes.
 
@@ -85,8 +83,6 @@ index=AWS
 | table _time eventName userIdentity.arn
     requestParameters sourceIPAddress
 ```
-
-The walkthrough examined the creation of an overprivileged access key and identified a `CreateAccessKey` event. The recorded date and time were 2025-12-29 17:59:23. The transcript describes the associated identity as the Root ARN. The exact ARN and access key ID were not clearly provided in the transcript.
 
 ## Key Findings
 
@@ -103,5 +99,3 @@ The walkthrough examined the creation of an overprivileged access key and identi
 
 ## Conclusion
 This investigation demonstrated how a SOC analyst can use AWS CloudTrail in Splunk to examine Console logins, failed authentication, access-key activity, S3 object operations, role assumption, and IAM changes. Correlating identity fields, source IPs, access-key IDs, event names, and request parameters helps establish which identity performed an action and what happened after authentication.
-
-*Note: Findings are limited to details explicitly stated in the walkthrough transcript. Where exact values were not provided, they have not been inferred.*
